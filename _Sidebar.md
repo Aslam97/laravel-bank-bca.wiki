@@ -1,11 +1,12 @@
 1. [Installation](https://github.com/Aslam97/laravel-bank-bca/wiki/Installation)
-2. [Get Token](https://github.com/Aslam97/laravel-bank-bca/wiki/Get-Token)
-3. [Business Banking](https://github.com/Aslam97/laravel-bank-bca/wiki/Business-Banking)
-4. Sakuku
-5. [General Information](https://github.com/Aslam97/laravel-bank-bca/wiki/General-Information)
-6. Fire
-7. Virtual Account
-8. Notification
-9. Financing
-10. Fund Collection
-11. Flazz BCA
+2. [Services](https://github.com/Aslam97/laravel-bank-bca/wiki/Services)
+3. [Get Token](https://github.com/Aslam97/laravel-bank-bca/wiki/Get-Token)
+4. [Business Banking](https://github.com/Aslam97/laravel-bank-bca/wiki/Business-Banking)
+5. Sakuku
+6. [General Information](https://github.com/Aslam97/laravel-bank-bca/wiki/General-Information)
+7. Fire
+8. Virtual Account
+9. Notification
+10. Financing
+11. Fund Collection
+12. Flazz BCA
